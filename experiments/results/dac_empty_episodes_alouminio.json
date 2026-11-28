@@ -1,0 +1,390 @@
+{
+  "what": "empty episodes in the DAC lesion runs (Honey-Jar, hjg preset)",
+  "code_version": "git:a2f59b1",
+  "package": "C:\\Users\\alouminios\\AppData\\Local\\Temp\\claude\\af5e3aa292212806\\a318911b-6206-4611-98ed-4ae70435d711\\scratchpad\\wt092\\gamebrains",
+  "python": "3.11.9",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "rounds": 3000,
+  "agents": 3,
+  "rows": {
+    "dac_all_layers": [
+      {
+        "seed": 1,
+        "episodes": 1372,
+        "empty": 1,
+        "solo": 327,
+        "collision": 1044,
+        "CALT": 0.1278780786037043,
+        "AALT": 0.10767466110531805
+      },
+      {
+        "seed": 2,
+        "episodes": 1379,
+        "empty": 0,
+        "solo": 289,
+        "collision": 1090,
+        "CALT": 0.11287796239895134,
+        "AALT": 0.09507901926202578
+      },
+      {
+        "seed": 3,
+        "episodes": 1394,
+        "empty": 0,
+        "solo": 374,
+        "collision": 1020,
+        "CALT": 0.12155480957349417,
+        "AALT": 0.10696496989600437
+      },
+      {
+        "seed": 4,
+        "episodes": 1355,
+        "empty": 2,
+        "solo": 335,
+        "collision": 1018,
+        "CALT": 0.13694689867817045,
+        "AALT": 0.09799035652694188
+      },
+      {
+        "seed": 5,
+        "episodes": 1377,
+        "empty": 0,
+        "solo": 368,
+        "collision": 1009,
+        "CALT": 0.12108307668521953,
+        "AALT": 0.1050874458874459
+      },
+      {
+        "seed": 6,
+        "episodes": 1381,
+        "empty": 1,
+        "solo": 433,
+        "collision": 947,
+        "CALT": 0.1358431825413269,
+        "AALT": 0.13649297282364722
+      },
+      {
+        "seed": 7,
+        "episodes": 1423,
+        "empty": 0,
+        "solo": 312,
+        "collision": 1111,
+        "CALT": 0.11755252889919748,
+        "AALT": 0.09478569753024363
+      },
+      {
+        "seed": 8,
+        "episodes": 1389,
+        "empty": 2,
+        "solo": 373,
+        "collision": 1014,
+        "CALT": 0.12554671649361498,
+        "AALT": 0.11496206269097402
+      },
+      {
+        "seed": 9,
+        "episodes": 1412,
+        "empty": 1,
+        "solo": 309,
+        "collision": 1102,
+        "CALT": 0.11801585994918061,
+        "AALT": 0.1074805808848362
+      },
+      {
+        "seed": 10,
+        "episodes": 1402,
+        "empty": 2,
+        "solo": 360,
+        "collision": 1040,
+        "CALT": 0.1377207229915776,
+        "AALT": 0.11811224489795917
+      }
+    ],
+    "dac_reactive_only": [
+      {
+        "seed": 1,
+        "episodes": 641,
+        "empty": 3,
+        "solo": 587,
+        "collision": 51,
+        "CALT": 0.7457124847852548,
+        "AALT": 0.6966092853416797
+      },
+      {
+        "seed": 2,
+        "episodes": 643,
+        "empty": 3,
+        "solo": 588,
+        "collision": 52,
+        "CALT": 0.7509336540128272,
+        "AALT": 0.7067082683307332
+      },
+      {
+        "seed": 3,
+        "episodes": 637,
+        "empty": 2,
+        "solo": 593,
+        "collision": 42,
+        "CALT": 0.7651402012248469,
+        "AALT": 0.7224146981627296
+      },
+      {
+        "seed": 4,
+        "episodes": 644,
+        "empty": 1,
+        "solo": 589,
+        "collision": 54,
+        "CALT": 0.7446285479404638,
+        "AALT": 0.6916926272066459
+      },
+      {
+        "seed": 5,
+        "episodes": 672,
+        "empty": 2,
+        "solo": 618,
+        "collision": 52,
+        "CALT": 0.7398959369817578,
+        "AALT": 0.6956716417910447
+      },
+      {
+        "seed": 6,
+        "episodes": 618,
+        "empty": 3,
+        "solo": 559,
+        "collision": 56,
+        "CALT": 0.729618731962482,
+        "AALT": 0.6788961038961038
+      },
+      {
+        "seed": 7,
+        "episodes": 631,
+        "empty": 2,
+        "solo": 583,
+        "collision": 46,
+        "CALT": 0.7722917770711889,
+        "AALT": 0.7293587705352411
+      },
+      {
+        "seed": 8,
+        "episodes": 638,
+        "empty": 2,
+        "solo": 591,
+        "collision": 45,
+        "CALT": 0.7504271488469602,
+        "AALT": 0.7068658280922432
+      },
+      {
+        "seed": 9,
+        "episodes": 635,
+        "empty": 3,
+        "solo": 575,
+        "collision": 57,
+        "CALT": 0.7342471915043006,
+        "AALT": 0.6764086361242758
+      },
+      {
+        "seed": 10,
+        "episodes": 659,
+        "empty": 2,
+        "solo": 614,
+        "collision": 43,
+        "CALT": 0.7573048790799932,
+        "AALT": 0.7123795027904617
+      }
+    ],
+    "dac_without_contextual": [
+      {
+        "seed": 1,
+        "episodes": 1376,
+        "empty": 1,
+        "solo": 401,
+        "collision": 974,
+        "CALT": 0.1528040548764387,
+        "AALT": 0.12114438206141263
+      },
+      {
+        "seed": 2,
+        "episodes": 1353,
+        "empty": 0,
+        "solo": 370,
+        "collision": 983,
+        "CALT": 0.13889780980243074,
+        "AALT": 0.12203306192943499
+      },
+      {
+        "seed": 3,
+        "episodes": 1413,
+        "empty": 0,
+        "solo": 402,
+        "collision": 1011,
+        "CALT": 0.17006723723625997,
+        "AALT": 0.127545476021734
+      },
+      {
+        "seed": 4,
+        "episodes": 1343,
+        "empty": 2,
+        "solo": 389,
+        "collision": 952,
+        "CALT": 0.1330035823986567,
+        "AALT": 0.1289549376797699
+      },
+      {
+        "seed": 5,
+        "episodes": 1416,
+        "empty": 0,
+        "solo": 197,
+        "collision": 1219,
+        "CALT": 0.06892776107967939,
+        "AALT": 0.059230821041287796
+      },
+      {
+        "seed": 6,
+        "episodes": 1355,
+        "empty": 1,
+        "solo": 441,
+        "collision": 913,
+        "CALT": 0.17506648951770906,
+        "AALT": 0.1475240206947524
+      },
+      {
+        "seed": 7,
+        "episodes": 1291,
+        "empty": 3,
+        "solo": 311,
+        "collision": 977,
+        "CALT": 0.13098958525742857,
+        "AALT": 0.1123185193394658
+      },
+      {
+        "seed": 8,
+        "episodes": 1344,
+        "empty": 3,
+        "solo": 455,
+        "collision": 886,
+        "CALT": 0.17521305075681537,
+        "AALT": 0.15103257398339365
+      },
+      {
+        "seed": 9,
+        "episodes": 1365,
+        "empty": 1,
+        "solo": 363,
+        "collision": 1001,
+        "CALT": 0.1424034555127994,
+        "AALT": 0.11369178632568214
+      },
+      {
+        "seed": 10,
+        "episodes": 1389,
+        "empty": 3,
+        "solo": 359,
+        "collision": 1027,
+        "CALT": 0.18533644072264813,
+        "AALT": 0.14761561437841178
+      }
+    ],
+    "qlearning_reference": [
+      {
+        "seed": 1,
+        "episodes": 1415,
+        "empty": 0,
+        "solo": 485,
+        "collision": 930,
+        "CALT": 0.1912123349870734,
+        "AALT": 0.1701782765477033
+      },
+      {
+        "seed": 2,
+        "episodes": 1400,
+        "empty": 0,
+        "solo": 436,
+        "collision": 964,
+        "CALT": 0.17024738582247395,
+        "AALT": 0.15382859867838408
+      },
+      {
+        "seed": 3,
+        "episodes": 1418,
+        "empty": 0,
+        "solo": 500,
+        "collision": 918,
+        "CALT": 0.18888198437920367,
+        "AALT": 0.1709779391982782
+      },
+      {
+        "seed": 4,
+        "episodes": 1410,
+        "empty": 0,
+        "solo": 486,
+        "collision": 924,
+        "CALT": 0.1867029545897431,
+        "AALT": 0.1741680194805195
+      },
+      {
+        "seed": 5,
+        "episodes": 1405,
+        "empty": 0,
+        "solo": 476,
+        "collision": 929,
+        "CALT": 0.18680391861543857,
+        "AALT": 0.16388690900451414
+      },
+      {
+        "seed": 6,
+        "episodes": 1403,
+        "empty": 0,
+        "solo": 475,
+        "collision": 928,
+        "CALT": 0.18811861992001178,
+        "AALT": 0.1683389415723463
+      },
+      {
+        "seed": 7,
+        "episodes": 1395,
+        "empty": 0,
+        "solo": 452,
+        "collision": 943,
+        "CALT": 0.17829590076638455,
+        "AALT": 0.15645916658120534
+      },
+      {
+        "seed": 8,
+        "episodes": 1404,
+        "empty": 0,
+        "solo": 476,
+        "collision": 928,
+        "CALT": 0.18313925724831065,
+        "AALT": 0.16096392908090484
+      },
+      {
+        "seed": 9,
+        "episodes": 1405,
+        "empty": 0,
+        "solo": 464,
+        "collision": 941,
+        "CALT": 0.1775268319789308,
+        "AALT": 0.15823575331772052
+      },
+      {
+        "seed": 10,
+        "episodes": 1414,
+        "empty": 0,
+        "solo": 505,
+        "collision": 909,
+        "CALT": 0.19331494392492599,
+        "AALT": 0.17807905031701066
+      }
+    ]
+  }
+}

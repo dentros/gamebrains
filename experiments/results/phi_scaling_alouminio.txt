@@ -1,0 +1,18 @@
+# python -m gamebrains.experiments.run_phi_scaling
+# code_version: git:a2f59b1 (tag v0.9.1)
+# host: alouminio, python 3.11.9
+# date: 2026-11-28T16:03Z
+
+spawn probe: True (a spawned worker started and reported back)
+
+ nodes  parallel   median s                   observed   phi
+[phi] computing serially: 6 nodes is below the 7-node threshold where workers start paying for themselves. The value is identical either way.
+     6      True      46.26      [49.29, 46.26, 35.99]   0.026359
+     6     False       4.94         [4.94, 5.42, 4.60]   0.026359
+       -> serial wins by 9.4x, identical value 0.026359
+     7      True      81.72      [81.72, 85.40, 78.81]   0.040219
+     7     False     106.33   [106.33, 121.88, 101.85]   0.040219
+       -> parallel wins by 1.3x, identical value 0.040219
+
+Crossover at 7 nodes. metrics/phi_autonomy.PARALLEL_MIN_NODES is 7.
+orphaned workers after the sweep: 0 (reaped 0)
